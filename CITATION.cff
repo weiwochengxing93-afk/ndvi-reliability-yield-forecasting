@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "NDVI-Modulated Observation Noise for Strict County-Level Corn Yield Forecasting"
+message: "If you use this repository, please cite the associated manuscript."
+authors:
+  - family-names: "Cheng"
+    given-names: "Zeyi"
+affiliation: "Independent Researcher, Guiyang, China"
+repository-code: "https://github.com/<your-username>/ndvi-reliability-yield-forecasting"
+license: "NOASSERTION"
+abstract: >-
+  Repository scaffold for the manuscript on NDVI-modulated observation-noise modeling
+  for strict county-level corn yield forecasting.

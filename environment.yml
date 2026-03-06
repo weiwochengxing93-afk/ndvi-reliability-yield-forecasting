@@ -1,0 +1,19 @@
+name: ndvi-reliability-yield-forecasting
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - scikit-learn
+  - jupyter
+  - pyyaml
+  - geopandas
+  - shapely
+  - rasterio
+  - pip
+  - pip:
+      - statsmodels
